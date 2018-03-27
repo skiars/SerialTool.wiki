@@ -28,5 +28,3 @@ uart_senddata((const char *)image_buff, 600);
 ``` C
 void uart_senddata(const char *buffer, int size);
 ```
-
-[Return to Index](./index.md)

@@ -3,13 +3,13 @@ SerialTool是一个串口调试工具，提供串口终端、串口示波器、�
 # 主界面介绍
 
 ## 终端界面
-![Terminal Interface](https://img-bbs.csdn.net/upload/201803/15/1521124577_909756.png)
+![Terminal Interface](./image/01.png)
 
 串口终端支持Ascii/Hex格式的数据收发，发送端支持定时重发。“发送”按钮左边的下拉列表为历史记录列表，最多支持最近20条发送过的数据(不包括重复的消息)。由于使用了代码编辑器控件QScintilla来显示文本内容，接收区和发送区支持语法高亮显示，。目前SerialTool只支持bash模式的高亮。
 
 ## 示波器界面
 
-![Plot Interface](https://img-bbs.csdn.net/upload/201803/15/1521124579_622928.png)
+![Plot Interface](./image/02.png)
 
 串口示波器最多支持16通道，用户可以单独控制每个通道的显示开关。点击通道名右边的色块可以修改通道颜色。Y轴范围即Y轴最大值与最小值之差。Y轴偏置为Y轴中心位置的值。X轴点数用于设置X轴显示的采样点数。拖动示波器控件下面的滚动条可以改变示波器当前显示的X轴位置。
 
